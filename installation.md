@@ -1,10 +1,5 @@
 # Installation (Linux)
 
-## Prerequisites
-To install you need irrklang installed.
- - Download [irrklang](https://www.ambiera.com/irrklang/downloads.html)
- - copy `.so` files to `/usr/lib/irrklang`
-
 ## install
  - clone [HiRISE](https://github.com/luksab/HiRISE) to any folder on your system.
  - go to the build folder: `cd build`
