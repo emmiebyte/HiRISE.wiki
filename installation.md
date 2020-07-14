@@ -4,7 +4,7 @@
  - clone [HiRISE](https://github.com/luksab/HiRISE) to any folder on your system.
  - create a build folder: `mkdir build`
  - go to the build folder: `cd build`
- - run make in the build folder: `cmake ..`
+ - run cmake in the build folder: `cmake ..`
  - make the project (you might want to vary the number of threads): `make -j12`
 ## run
 run by launching `./main`
